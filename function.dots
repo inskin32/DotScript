@@ -1,0 +1,6 @@
+DotScript.open
+create.function("function.func") [
+write("hi")
+console.write("hi")
+]
+DotScript.close
