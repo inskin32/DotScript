@@ -1,0 +1,11 @@
+DotScript.open
+import device
+create.file("index.html")
+index.html.content == [
+<html>
+<body>
+<h2>hi</h2>
+</body>
+</html>
+index.html.location == device.desktop
+DorScript.close
