@@ -1,0 +1,6 @@
+DotScript.open
+import random
+create.list.id = list
+list == ("1 2 3 4 5")
+random.choose from list
+DotScript.close
