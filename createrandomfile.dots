@@ -1,0 +1,8 @@
+DorScript.open
+import device
+create.file("file.txt")
+file.txt.content == [
+hi
+]
+file.txt.location == device.desktop
+DotScript.close
