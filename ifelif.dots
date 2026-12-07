@@ -1,0 +1,13 @@
+DotScript.open
+input.id = hello
+hello == ("what's your name?")
+if hello == "i don't have one" [
+write("yeah, of course...")
+]
+elif hello == "hi" [
+write("what?")
+]
+else [
+write("ok")
+]
+DotScript.close
