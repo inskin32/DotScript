@@ -1,0 +1,11 @@
+DotScript.open
+import dotface
+create.function("hi.func") [
+write("hi")
+]
+dotface.width == 20x300
+dotface.write("wow")
+dotface.button [
+button.text = "hello"
+button.command = hi.func
+DotScript.close
