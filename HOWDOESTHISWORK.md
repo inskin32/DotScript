@@ -1,4 +1,4 @@
-# Ok, but HOW SHOULD I USE THIS? and WHY WAS THIS INVENTED?
+# Ok, but HOW SHOULD I USE THIS? And WHY WAS THIS INVENTED?
 DotScript is programmed to interact with the
 device and even program more complex things with
 not many strings. This Means thet you can program
