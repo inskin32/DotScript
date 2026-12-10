@@ -1,0 +1,14 @@
+DotScript.open
+import dotface
+create.function("hi.func") [
+write("hi")
+]
+dotface.width == 20x300
+dotface.write("wow").id == wow
+wow dotface.coordinates == x10;y10
+dotface.button [
+button.coordinates == x12;y12
+button.text = "hello"
+button.command = hi.func
+]
+DotScript.close
